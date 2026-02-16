@@ -1,0 +1,71 @@
+# Sensitive files - DO NOT COMMIT
+# Signing certificates and keystores
+**/*.jks
+**/*.keystore
+**/*.mobileprovision
+**/*.p12
+**/*.cer
+**/*.pem
+res_flutter/signing/
+res_rn/signing/
+
+# Firebase configuration files (may contain project-specific info)
+res_flutter/firebase/**/*.json
+res_flutter/firebase/**/*.plist
+res_rn/firebase/**/*.json
+res_rn/firebase/**/*.plist
+
+# Environment files (may contain API keys and secrets)
+**/.env*
+res_flutter/env/
+res_rn/env/
+
+# Generated output
+output/
+test_output/
+
+# Node modules (if any are added in future)
+node_modules/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Test configs with real credentials (if any)
+test-config.json
+*-config.json
+!config.json
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+
+# Local base architecture folders (if they contain proprietary code)
+basearch_flutter/
+basearch_rn/

@@ -1,0 +1,256 @@
+{
+    "meta": {
+      "projectName": "super_app",
+      "outputDirectory": "output",
+      "dryRun": false,
+      "overwriteIfExists": false
+    },
+  
+    "flavors": ["dev", "stage", "prod"],
+  
+    "common": {
+      "organization": "company",
+      "appDisplayName": {
+        "dev": "Super App Dev",
+        "stage": "Super App Stage",
+        "prod": "Super App"
+      },
+      "apiBaseUrl": {
+        "dev": "https://api.dev.example.com",
+        "stage": "https://api.stage.example.com",
+        "prod": "https://api.example.com"
+      }
+    },
+  
+    "flutter": {
+      "enabled": true,
+  
+      "baseArchPath": "basearch_flutter",
+      "baseArchBranch": null,
+      "baseArchUsername": null,
+      "baseArchPassword": null,
+      "resourcePath": "res_flutter",
+  
+      "dart": {
+        "organizationImport": "com.company.superapp"
+      },
+  
+      "android": {
+        "baseApplicationId": "com.company.superapp",
+        "flavorSuffix": {
+          "dev": ".dev",
+          "stage": ".stage",
+          "prod": ""
+        },
+        "minSdk": 24,
+        "targetSdk": 34,
+        "compileSdk": 34
+      },
+  
+      "ios": {
+        "baseBundleId": "com.company.superapp",
+        "flavorSuffix": {
+          "dev": ".dev",
+          "stage": ".stage",
+          "prod": ""
+        },
+        "deploymentTarget": "13.0",
+        "teamId": "XXXXXXXXXX"
+      },
+  
+      "firebase": {
+        "android": {
+          "dev": "res_flutter/firebase/dev/google-services.json",
+          "stage": "res_flutter/firebase/stage/google-services.json",
+          "prod": "res_flutter/firebase/prod/google-services.json"
+        },
+        "ios": {
+          "dev": "res_flutter/firebase/dev/GoogleService-Info.plist",
+          "stage": "res_flutter/firebase/stage/GoogleService-Info.plist",
+          "prod": "res_flutter/firebase/prod/GoogleService-Info.plist"
+        }
+      },
+  
+      "env": {
+        "dev": "res_flutter/env/.env.dev",
+        "stage": "res_flutter/env/.env.stage",
+        "prod": "res_flutter/env/.env.prod"
+      },
+  
+      "icons": {
+        "android": {
+          "dev": "res_flutter/icons/dev/android",
+          "stage": "res_flutter/icons/stage/android",
+          "prod": "res_flutter/icons/prod/android"
+        },
+        "ios": {
+          "dev": "res_flutter/icons/dev/ios",
+          "stage": "res_flutter/icons/stage/ios",
+          "prod": "res_flutter/icons/prod/ios"
+        }
+      },
+  
+      "assets": {
+        "copy": [
+          {
+            "from": "res_flutter/assets/common",
+            "to": "assets"
+          }
+        ]
+      },
+  
+      "features": {
+        "useFlavors": true,
+        "useFirebase": true,
+        "useEnvFiles": true,
+        "useCustomIcons": true
+      },
+
+      "signing": {
+        "android": {
+          "dev": {
+            "storeFile": "res_flutter/signing/android/dev/keystore.jks",
+            "storePassword": "ENV:FLUTTER_DEV_KEYSTORE_PASSWORD",
+            "keyAlias": "dev-key",
+            "keyPassword": "ENV:FLUTTER_DEV_KEY_PASSWORD"
+          },
+          "stage": {
+            "storeFile": "res_flutter/signing/android/stage/keystore.jks",
+            "storePassword": "ENV:FLUTTER_STAGE_KEYSTORE_PASSWORD",
+            "keyAlias": "stage-key",
+            "keyPassword": "ENV:FLUTTER_STAGE_KEY_PASSWORD"
+          },
+          "prod": {
+            "storeFile": "res_flutter/signing/android/prod/keystore.jks",
+            "storePassword": "ENV:FLUTTER_PROD_KEYSTORE_PASSWORD",
+            "keyAlias": "prod-key",
+            "keyPassword": "ENV:FLUTTER_PROD_KEY_PASSWORD"
+          }
+        },
+        "ios": {
+          "dev": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_flutter/signing/ios/dev/profile.mobileprovision"
+          },
+          "stage": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_flutter/signing/ios/stage/profile.mobileprovision"
+          },
+          "prod": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_flutter/signing/ios/prod/profile.mobileprovision"
+          }
+        }
+      }
+    },
+  
+    "reactNative": {
+      "enabled": true,
+  
+      "baseArchPath": "basearch_rn",
+      "baseArchBranch": null,
+      "baseArchUsername": null,
+      "baseArchPassword": null,
+      "resourcePath": "res_rn",
+  
+      "android": {
+        "baseApplicationId": "com.company.superapp",
+        "flavorSuffix": {
+          "dev": ".dev",
+          "stage": ".stage",
+          "prod": ""
+        },
+        "minSdk": 24,
+        "targetSdk": 34,
+        "compileSdk": 34
+      },
+  
+      "ios": {
+        "baseBundleId": "com.company.superapp",
+        "flavorSuffix": {
+          "dev": ".dev",
+          "stage": ".stage",
+          "prod": ""
+        },
+        "deploymentTarget": "13.0",
+        "teamId": "XXXXXXXXXX"
+      },
+  
+      "firebase": {
+        "android": {
+          "dev": "res_rn/firebase/dev/google-services.json",
+          "stage": "res_rn/firebase/stage/google-services.json",
+          "prod": "res_rn/firebase/prod/google-services.json"
+        },
+        "ios": {
+          "dev": "res_rn/firebase/dev/GoogleService-Info.plist",
+          "stage": "res_rn/firebase/stage/GoogleService-Info.plist",
+          "prod": "res_rn/firebase/prod/GoogleService-Info.plist"
+        }
+      },
+  
+      "env": {
+        "dev": "res_rn/env/.env.dev",
+        "stage": "res_rn/env/.env.stage",
+        "prod": "res_rn/env/.env.prod"
+      },
+  
+      "icons": {
+        "android": {
+          "dev": "res_rn/icons/dev/android",
+          "stage": "res_rn/icons/stage/android",
+          "prod": "res_rn/icons/prod/android"
+        },
+        "ios": {
+          "dev": "res_rn/icons/dev/ios",
+          "stage": "res_rn/icons/stage/ios",
+          "prod": "res_rn/icons/prod/ios"
+        }
+      },
+  
+      "features": {
+        "useFlavors": true,
+        "useFirebase": true,
+        "useEnvFiles": true,
+        "useCustomIcons": true
+      },
+
+      "signing": {
+        "android": {
+          "dev": {
+            "storeFile": "res_rn/signing/android/dev/keystore.jks",
+            "storePassword": "ENV:RN_DEV_KEYSTORE_PASSWORD",
+            "keyAlias": "dev-key",
+            "keyPassword": "ENV:RN_DEV_KEY_PASSWORD"
+          },
+          "stage": {
+            "storeFile": "res_rn/signing/android/stage/keystore.jks",
+            "storePassword": "ENV:RN_STAGE_KEYSTORE_PASSWORD",
+            "keyAlias": "stage-key",
+            "keyPassword": "ENV:RN_STAGE_KEY_PASSWORD"
+          },
+          "prod": {
+            "storeFile": "res_rn/signing/android/prod/keystore.jks",
+            "storePassword": "ENV:RN_PROD_KEYSTORE_PASSWORD",
+            "keyAlias": "prod-key",
+            "keyPassword": "ENV:RN_PROD_KEY_PASSWORD"
+          }
+        },
+        "ios": {
+          "dev": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_rn/signing/ios/dev/profile.mobileprovision"
+          },
+          "stage": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_rn/signing/ios/stage/profile.mobileprovision"
+          },
+          "prod": {
+            "teamId": "XXXXXXXXXX",
+            "provisioningProfile": "res_rn/signing/ios/prod/profile.mobileprovision"
+          }
+        }
+      }
+    }
+  }
+  
